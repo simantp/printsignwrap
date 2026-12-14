@@ -1,0 +1,18 @@
+# Environment & secrets
+.env
+*.env
+scratch/
+
+# Live backups & dumps
+*.zip
+live_db_export_*.sql
+database/latest_backup.sql
+live_exporter.php
+
+# Deployment scripts & docs containing credentials
+DEPLOYMENT.md
+bin/deploy_*.ps1
+
+# OS & editor files
+.DS_Store
+Thumbs.db
